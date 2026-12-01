@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026년 12월 01일 미국 주식 뉴스레터</title>
+  <style>
+    /* ── Reset & Base ── */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+      background-color: #f0f4f8;
+      color: #1a202c;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    /* ── Outer Wrapper ── */
+    .email-wrapper {
+      width: 100%;
+      padding: 24px 16px;
+      background-color: #f0f4f8;
+    }
+
+    /* ── Card Container ── */
+    .card {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    /* ── Header ── */
+    .header {
+      background: linear-gradient(135deg, #0f2044 0%, #1a56a4 60%, #2d7dd2 100%);
+      padding: 40px 48px 36px;
+      color: #ffffff;
+    }
+    .header-flag { font-size: 28px; margin-bottom: 8px; }
+    .header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.3;
+    }
+    .header-meta {
+      margin-top: 10px;
+      font-size: 13px;
+      opacity: 0.75;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 2px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── Section Common ── */
+    .section {
+      padding: 32px 48px;
+      border-bottom: 1px solid #e8ecf2;
+    }
+    .section:last-child { border-bottom: none; }
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #6b7a99;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ── Summary List ── */
+    .summary-list { list-style: none; }
+    .summary-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f4f8;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: #2d3748;
+      display: flex;
+      gap: 10px;
+    }
+    .summary-list li:last-child { border-bottom: none; }
+    .summary-dot {
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      background: #3b82f6;
+      border-radius: 50%;
+      margin-top: 8px;
+    }
+
+    /* ── Insight Box ── */
+    .insight-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #f0f9ff 100%);
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid #3b82f6;
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+    }
+    .insight-box p {
+      font-size: 15px;
+      line-height: 1.85;
+      color: #1e3a5f;
+    }
+
+    /* ── Article Cards ── */
+    .article-card {
+      display: block;
+      text-decoration: none;
+      padding: 14px 0;
+      border-bottom: 1px solid #f0f4f8;
+      transition: background 0.15s;
+    }
+    .article-card:last-child { border-bottom: none; }
+    .article-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1d4ed8;
+      line-height: 1.45;
+      margin-bottom: 5px;
+    }
+    .article-meta {
+      font-size: 12px;
+      color: #94a3b8;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .article-source-dot {
+      width: 4px; height: 4px;
+      background: #cbd5e1;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* ── Comment Box ── */
+    .comment-box {
+      background: #fafafa;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 18px 22px;
+      font-size: 14px;
+      line-height: 1.75;
+      color: #4a5568;
+    }
+    .comment-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 8px;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: #1e293b;
+      padding: 28px 48px;
+      text-align: center;
+    }
+    .footer p {
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.7;
+    }
+    .footer a { color: #94a3b8; }
+    .disclaimer {
+      margin-top: 10px;
+      font-size: 11px;
+      color: #475569;
+      padding-top: 10px;
+      border-top: 1px solid #334155;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 620px) {
+      .header { padding: 28px 24px 24px; }
+      .header h1 { font-size: 20px; }
+      .section { padding: 24px; }
+      .footer { padding: 20px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <div class="card">
+
+      <!-- ── HEADER ── -->
+      <div class="header">
+        <div class="header-flag">🇺🇸</div>
+        <h1>미국 주식 뉴스레터</h1>
+        <div class="header-meta">
+          <span>2026년 12월 01일</span>
+          <span class="badge">AI Powered</span>
+        </div>
+      </div>
+
+      <!-- ── SUMMARY ── -->
+      <div class="section">
+        <div class="section-title">📋 오늘의 주요 뉴스</div>
+        <ul class="summary-list">
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>S&P 500의 3개월 연속 월간 하락 이후, 증시 선물은 고용 및 제조업 지표 대기를 앞두고 반등세를 기록 중임 → 매크로 지표 결과에 따라 단기 변동성이 확대될 가능성 존재</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>유로존 인플레이션이 3년 최고치에서 완화되었으나, 이란 및 우크라이나 전쟁으로 인한 에너지 가격 충격으로 추가 금리 인상 압력이 지속됨 → 글로벌 유동성 축소 우려가 증시에 부담으로 작용</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>앤트로픽(Anthropic) 관련 HSBC의 홀드(Hold) 등교와 바이드(Baird)의 아웃퍼폼(Outperform) 개시가 엇갈리는 가운데, CEO의 규제 관련 대담한 제안이 나옴 → AI 섹터 내 규제 리스크와 성장 기대감이 혼재될 전망</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>크라우드스트라이크(CrowdStrike)가 엔비디아(NVDA)와의 파트너십을 확장하여 고성능 AI 인프라를 도입함 → AI 보안 및 반도체 생태계의 연계성이 더욱 강화되는 계기가 될 것</span>
+          </li>
+          
+        </ul>
+      </div>
+
+      <!-- ── INSIGHT ── -->
+      <div class="section">
+        <div class="section-title">💡 오늘의 투자 인사이트</div>
+        <div class="insight-box">
+          <p>월가 증시는 S&P 500의 3개월 연속 하락 마감 이후 대기 중인 고용 및 제조업 데이터에 주목하며 방향성을 탐색하고 있습니다. 거시경제 측면에서는 지정학적 리스크로 인한 에너지 가격 충격과 유로존의 인플레이션 압력이 여전히 금리 인하 기대를 제한하는 요인으로 작용하고 있습니다. 개별 섹터에서는 엔비디아(NVDA)를 축으로 한 AI 및 반도체 생태계의 확장(크라우드스트라이크 협력 등)이 이어지고 있으나, 동시에 AI 관련 규제 이슈와 밸류에이션 논쟁도 병존하고 있어 선별적인 접근이 요구됩니다. 따라서 향후 발표되는 매크로 지표와 빅테크 기업들의 AI 상용화 속도를 면밀히 모니터링하며 리스크 관리에 집중하는 전략이 바람직합니다. 📌 주목 섹터: 반도체 및 AI, 사이버보안, 에너지 — AI 생태계의 확장성과 매크로 변동성 속 방어력이 공존하는 국면이기 때문</p>
+        </div>
+      </div>
+
+      <!-- ── ARTICLES ── -->
+      <div class="section">
+        <div class="section-title">🔗 주요 기사 모음</div>
+        
+        <a class="article-card" href="https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html" target="_blank" rel="noopener">
+          <div class="article-title">Stock futures rise after S&P 500 posts third straight monthly loss: Live updates</div>
+          <div class="article-meta">
+            <span>CNBC Top News</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-01</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html" target="_blank" rel="noopener">
+          <div class="article-title">Euro zone inflation eases from three-year high — but rate hike still looms</div>
+          <div class="article-meta">
+            <span>CNBC Top News</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-01</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/earnings/amber-international-holding-drc-earnings-beat-by-002-revenue-fell-short-of-estimates-5058045" target="_blank" rel="noopener">
+          <div class="article-title">Amber International Holding DRC earnings beat by $0.02, revenue fell short of estimates</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-01</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/sec-filings/fg-communities-holdings-elects-directors-and-approves-proposals-at-annual-meeting-93CH-5058044" target="_blank" rel="noopener">
+          <div class="article-title">FG Communities Holdings elects directors and approves proposals at annual meeting</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-01</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/analyst-ratings/snap-stock-price-target-raised-to-7-by-wells-fargo-amid-engagement-concerns-93CH-5058042" target="_blank" rel="noopener">
+          <div class="article-title">Snap stock price target raised to $7 by Wells Fargo amid engagement concerns</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-01</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/analyst-ratings/needham-cuts-vicor-stock-price-target-to-250-from-350-on-multiple-compression-93CH-5058040" target="_blank" rel="noopener">
+          <div class="article-title">Needham cuts Vicor stock price target to $250 from $350 on multiple compression</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-01</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/analyst-ratings/hsbc-initiates-anthropic-stock-coverage-with-hold-rating-90-target-93CH-5058039" target="_blank" rel="noopener">
+          <div class="article-title">HSBC initiates Anthropic stock coverage with Hold rating, $90 target</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-01</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-drops-bold-proposal-112048735.html?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Anthropic CEO Drops Bold Proposal That Could Reshape AI</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (MSFT)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-01</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/analyst-ratings/baird-initiates-anthropic-stock-with-outperform-on-ai-adoption-outlook-93CH-5058037" target="_blank" rel="noopener">
+          <div class="article-title">Baird initiates Anthropic stock with Outperform on AI adoption outlook</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-01</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/company-news/energy-fuels-hits-two-rare-earth-milestones-in-gadolinium-terbium-93CH-5058036" target="_blank" rel="noopener">
+          <div class="article-title">Energy Fuels hits two rare earth milestones in gadolinium, terbium</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-01</span>
+            
+          </div>
+        </a>
+        
+      </div>
+
+      <!-- ── EDITOR COMMENT (조건부) ── -->
+      
+
+      <!-- ── FOOTER ── -->
+      <div class="footer">
+        <p>이 뉴스레터는 Gemini AI가 자동 생성하고 <strong style="color:#94a3b8">형</strong>이 최종 검토했습니다.</p>
+        <p class="disclaimer">
+          본 뉴스레터는 투자 권유가 아닌 정보 제공 목적으로 작성되었습니다.<br>
+          투자에 대한 최종 판단과 책임은 본인에게 있습니다.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
