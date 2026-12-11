@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026년 12월 11일 미국 주식 뉴스레터</title>
+  <style>
+    /* ── Reset & Base ── */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+      background-color: #f0f4f8;
+      color: #1a202c;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    /* ── Outer Wrapper ── */
+    .email-wrapper {
+      width: 100%;
+      padding: 24px 16px;
+      background-color: #f0f4f8;
+    }
+
+    /* ── Card Container ── */
+    .card {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    /* ── Header ── */
+    .header {
+      background: linear-gradient(135deg, #0f2044 0%, #1a56a4 60%, #2d7dd2 100%);
+      padding: 40px 48px 36px;
+      color: #ffffff;
+    }
+    .header-flag { font-size: 28px; margin-bottom: 8px; }
+    .header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.3;
+    }
+    .header-meta {
+      margin-top: 10px;
+      font-size: 13px;
+      opacity: 0.75;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 2px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── Section Common ── */
+    .section {
+      padding: 32px 48px;
+      border-bottom: 1px solid #e8ecf2;
+    }
+    .section:last-child { border-bottom: none; }
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #6b7a99;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ── Summary List ── */
+    .summary-list { list-style: none; }
+    .summary-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f4f8;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: #2d3748;
+      display: flex;
+      gap: 10px;
+    }
+    .summary-list li:last-child { border-bottom: none; }
+    .summary-dot {
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      background: #3b82f6;
+      border-radius: 50%;
+      margin-top: 8px;
+    }
+
+    /* ── Insight Box ── */
+    .insight-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #f0f9ff 100%);
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid #3b82f6;
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+    }
+    .insight-box p {
+      font-size: 15px;
+      line-height: 1.85;
+      color: #1e3a5f;
+    }
+
+    /* ── Article Cards ── */
+    .article-card {
+      display: block;
+      text-decoration: none;
+      padding: 14px 0;
+      border-bottom: 1px solid #f0f4f8;
+      transition: background 0.15s;
+    }
+    .article-card:last-child { border-bottom: none; }
+    .article-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1d4ed8;
+      line-height: 1.45;
+      margin-bottom: 5px;
+    }
+    .article-meta {
+      font-size: 12px;
+      color: #94a3b8;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .article-source-dot {
+      width: 4px; height: 4px;
+      background: #cbd5e1;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* ── Comment Box ── */
+    .comment-box {
+      background: #fafafa;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 18px 22px;
+      font-size: 14px;
+      line-height: 1.75;
+      color: #4a5568;
+    }
+    .comment-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 8px;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: #1e293b;
+      padding: 28px 48px;
+      text-align: center;
+    }
+    .footer p {
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.7;
+    }
+    .footer a { color: #94a3b8; }
+    .disclaimer {
+      margin-top: 10px;
+      font-size: 11px;
+      color: #475569;
+      padding-top: 10px;
+      border-top: 1px solid #334155;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 620px) {
+      .header { padding: 28px 24px 24px; }
+      .header h1 { font-size: 20px; }
+      .section { padding: 24px; }
+      .footer { padding: 20px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <div class="card">
+
+      <!-- ── HEADER ── -->
+      <div class="header">
+        <div class="header-flag">🇺🇸</div>
+        <h1>미국 주식 뉴스레터</h1>
+        <div class="header-meta">
+          <span>2026년 12월 11일</span>
+          <span class="badge">AI Powered</span>
+        </div>
+      </div>
+
+      <!-- ── SUMMARY ── -->
+      <div class="section">
+        <div class="section-title">📋 오늘의 주요 뉴스</div>
+        <ul class="summary-list">
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>연준의 매파적 기조와 AI 부채·크레딧 리스크 부각 → 기술주 중심의 시장 변동성 확대 및 투자 심리 위축</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>빌 게이츠의 사이버보안 경고 및 Principal Financial의 보안 사고 발생 → 사이버보안 관련 섹터 주목도 증가</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>미 상원의 예산안 통과 임박으로 셧다운 우려 해소 → 단기적 거시 불확실성 완화 요인으로 작용</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>월가 전략가들의 방어주(Walmart, Apple 등) 침체 함정 경고 → 전통적 안전자산에 대한 재평가 필요성 대두</span>
+          </li>
+          
+        </ul>
+      </div>
+
+      <!-- ── INSIGHT ── -->
+      <div class="section">
+        <div class="section-title">💡 오늘의 투자 인사이트</div>
+        <div class="insight-box">
+          <p>현재 시장은 매파적인 연준의 통화정책 기조와 AI 인프라 투자에 연계된 부채 리스크가 맞물리면서, 최근 한 달 내 가장 큰 폭의 조정을 겪는 등 '매수 파업(Buyers' Strike)' 양상을 보이고 있습니다. 특히 엔비디아(NVDA)를 비롯한 핵심 AI·반도체 테크주의 조정이 두드러진 가운데, 뱅크오브아메리카(BofA) 등 주요 기관은 월마트(WMT), 애플(AAPL) 같은 전통적 방어주마저 경기침체 함정에 빠질 수 있다고 경고하고 있습니다. 유가 하락과 예산안 통과 기대감이라는 긍정적 요인도 존재하나, 고금리 장기화의 후폭풍과 AI 생태계의 자금줄 경색 우려는 당분간 리스크 관리 중심의 보수적 접근을 요구합니다. 따라서 투자자들은 무리한 저가 매수보다는 거시 지표와 기업들의 자금 조달 능력을 면밀히 모니터링할 필요가 있습니다. 📌 주목 섹터: 사이버보안, 방어주, 반도체 — 사이버 위협 증가에 따른 보안 수요 확대와 기술주 조정 속 옥석 가리기 필요성 대두</p>
+        </div>
+      </div>
+
+      <!-- ── ARTICLES ── -->
+      <div class="section">
+        <div class="section-title">🔗 주요 기사 모음</div>
+        
+        <a class="article-card" href="https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html" target="_blank" rel="noopener">
+          <div class="article-title">Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates</div>
+          <div class="article-meta">
+            <span>CNBC Top News</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-11</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories" target="_blank" rel="noopener">
+          <div class="article-title">Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.</div>
+          <div class="article-meta">
+            <span>MarketWatch</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-11</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/commodities-news/morning-bid-dont-fight-the-fed-5081731" target="_blank" rel="noopener">
+          <div class="article-title">Morning Bid: Don’t fight the Fed</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-11</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632" target="_blank" rel="noopener">
+          <div class="article-title">US Senate poised to pass spending bill to avert government shutdown</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-11</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/economy-news/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-5081672" target="_blank" rel="noopener">
+          <div class="article-title">Early AI usage lifts productivity, poorer nations lagging, OECD says</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-11</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/company-news/miax-announces-leadership-changes-at-dorman-trading-fcm-93CH-5081726" target="_blank" rel="noopener">
+          <div class="article-title">MIAX announces leadership changes at Dorman Trading FCM</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-11</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/economy-news/meet-the-key-us-swing-voters-of-2028-bluecollarmillennials-5081617" target="_blank" rel="noopener">
+          <div class="article-title">Meet the key US swing voters of 2028: Blue-collar millennials</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-11</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/company-news/invitation-homes-raises-quarterly-dividend-33-to-031-per-share-93CH-5081725" target="_blank" rel="noopener">
+          <div class="article-title">Invitation Homes raises quarterly dividend 3.3% to $0.31 per share</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-11</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/company-news/gallagher-acquires-ukbased-robins-row-insurance-holdings-93CH-5081724" target="_blank" rel="noopener">
+          <div class="article-title">Gallagher acquires UK-based Robins Row Insurance Holdings</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-11</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories" target="_blank" rel="noopener">
+          <div class="article-title">Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns</div>
+          <div class="article-meta">
+            <span>MarketWatch</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-11</span>
+            
+          </div>
+        </a>
+        
+      </div>
+
+      <!-- ── EDITOR COMMENT (조건부) ── -->
+      
+
+      <!-- ── FOOTER ── -->
+      <div class="footer">
+        <p>이 뉴스레터는 Gemini AI가 자동 생성하고 <strong style="color:#94a3b8">형</strong>이 최종 검토했습니다.</p>
+        <p class="disclaimer">
+          본 뉴스레터는 투자 권유가 아닌 정보 제공 목적으로 작성되었습니다.<br>
+          투자에 대한 최종 판단과 책임은 본인에게 있습니다.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
