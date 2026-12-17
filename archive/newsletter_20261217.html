@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026년 12월 17일 미국 주식 뉴스레터</title>
+  <style>
+    /* ── Reset & Base ── */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+      background-color: #f0f4f8;
+      color: #1a202c;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    /* ── Outer Wrapper ── */
+    .email-wrapper {
+      width: 100%;
+      padding: 24px 16px;
+      background-color: #f0f4f8;
+    }
+
+    /* ── Card Container ── */
+    .card {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    /* ── Header ── */
+    .header {
+      background: linear-gradient(135deg, #0f2044 0%, #1a56a4 60%, #2d7dd2 100%);
+      padding: 40px 48px 36px;
+      color: #ffffff;
+    }
+    .header-flag { font-size: 28px; margin-bottom: 8px; }
+    .header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.3;
+    }
+    .header-meta {
+      margin-top: 10px;
+      font-size: 13px;
+      opacity: 0.75;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 2px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── Section Common ── */
+    .section {
+      padding: 32px 48px;
+      border-bottom: 1px solid #e8ecf2;
+    }
+    .section:last-child { border-bottom: none; }
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #6b7a99;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ── Summary List ── */
+    .summary-list { list-style: none; }
+    .summary-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f4f8;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: #2d3748;
+      display: flex;
+      gap: 10px;
+    }
+    .summary-list li:last-child { border-bottom: none; }
+    .summary-dot {
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      background: #3b82f6;
+      border-radius: 50%;
+      margin-top: 8px;
+    }
+
+    /* ── Insight Box ── */
+    .insight-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #f0f9ff 100%);
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid #3b82f6;
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+    }
+    .insight-box p {
+      font-size: 15px;
+      line-height: 1.85;
+      color: #1e3a5f;
+    }
+
+    /* ── Article Cards ── */
+    .article-card {
+      display: block;
+      text-decoration: none;
+      padding: 14px 0;
+      border-bottom: 1px solid #f0f4f8;
+      transition: background 0.15s;
+    }
+    .article-card:last-child { border-bottom: none; }
+    .article-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1d4ed8;
+      line-height: 1.45;
+      margin-bottom: 5px;
+    }
+    .article-meta {
+      font-size: 12px;
+      color: #94a3b8;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .article-source-dot {
+      width: 4px; height: 4px;
+      background: #cbd5e1;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* ── Comment Box ── */
+    .comment-box {
+      background: #fafafa;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 18px 22px;
+      font-size: 14px;
+      line-height: 1.75;
+      color: #4a5568;
+    }
+    .comment-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 8px;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: #1e293b;
+      padding: 28px 48px;
+      text-align: center;
+    }
+    .footer p {
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.7;
+    }
+    .footer a { color: #94a3b8; }
+    .disclaimer {
+      margin-top: 10px;
+      font-size: 11px;
+      color: #475569;
+      padding-top: 10px;
+      border-top: 1px solid #334155;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 620px) {
+      .header { padding: 28px 24px 24px; }
+      .header h1 { font-size: 20px; }
+      .section { padding: 24px; }
+      .footer { padding: 20px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <div class="card">
+
+      <!-- ── HEADER ── -->
+      <div class="header">
+        <div class="header-flag">🇺🇸</div>
+        <h1>미국 주식 뉴스레터</h1>
+        <div class="header-meta">
+          <span>2026년 12월 17일</span>
+          <span class="badge">AI Powered</span>
+        </div>
+      </div>
+
+      <!-- ── SUMMARY ── -->
+      <div class="section">
+        <div class="section-title">📋 오늘의 주요 뉴스</div>
+        <ul class="summary-list">
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>[마이크론 호실적과 AI 반도체 랠리] → 시장 전반의 투자 심리를 개선하며 닛케이 등 글로벌 증시 상승 견인</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>[애플, 버지니아주 마이크론 메모리 공장에 85억 달러 투자] → 관세 환급금을 국내 제조업으로 환원하며 공급망 다변화 및 반도체 섹터에 긍정적 영향</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>[아마존·마이크로소프트·구글 등 빅테크, 백악관 AI 안전 협약(AI Safety Pact) 동참] → 규제 불확실성 완화 및 AI 생태계의 건전한 성장 기대</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>[셰브론, 퍼미안 분지 마이크론 데이터 센터용 2.7GW 발전소 승인] → 급증하는 AI 데이터 센터 전력 수요를 충족하는 인프라 확대 계기</span>
+          </li>
+          
+        </ul>
+      </div>
+
+      <!-- ── INSIGHT ── -->
+      <div class="section">
+        <div class="section-title">💡 오늘의 투자 인사이트</div>
+        <div class="insight-box">
+          <p>오늘 미국 증시는 마이크론의 호실적 발표와 반도체 섹터를 중심으로 한 AI 모멘텀이 시장 전반의 위험 자산 선호 심리를 자극하며 개장 전 긍정적인 분위기를 형성하고 있습니다. 특히 애플(AAPL)의 대규모 국내 반도체 투자와 셰브론(CVX)의 대형 전력 인프라 승인 뉴스는 AI 밸류체인이 소프트웨어를 넘어 하드웨어와 에너지 인프라 영역으로 확장되고 있음을 보여줍니다. 다만, 빅테크 기업들의 AI 안전 협약 동참과 일부 반도체 관련 공급망 리스크는 개별 종목의 변동성을 키울 수 있으므로 펀더멘털 중심의 선별적 접근이 필요합니다. 📌 주목 섹터: 반도체(Semiconductors), AI 인프라(AI Infrastructure), 에너지(Energy) — 마이크론 실적 호조와 데이터 센터 전력 수요 급증에 따른 수혜 기대</p>
+        </div>
+      </div>
+
+      <!-- ── ARTICLES ── -->
+      <div class="section">
+        <div class="section-title">🔗 주요 기사 모음</div>
+        
+        <a class="article-card" href="https://www.fool.com/investing/2026/12/16/prediction-heres-what-a-2500-investment-in-archer-aviation-will-be-worth-in-5-years-now-that-it-owns-3-boeing-businesses/?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Prediction: Here's What a $2,500 Investment in Archer Aviation Will Be Worth in 5 Years Now That It Owns 3 Boeing Businesses</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (BA)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-17</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (TSLA)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-17</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://247wallst.com/investing/2026/12/16/mackenzie-scott-just-gave-feeding-america-1-billion-about-1-of-what-her-amazon-shares-from-the-jeff-bezos-divorce-would-be-worth-today-heres-what-a-66-year-old-who-bought-amazon-that-day-saves-by/?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">MacKenzie Scott Just Gave Feeding America $1 Billion, About 1% of What Her Amazon Shares From the Jeff Bezos Divorce Would Be Worth Today. Here’s What a 66-Year-Old Who Bought Amazon That Day Saves by Giving the Way She Does</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (AMZN)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-17</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://247wallst.com/investing/2026/12/16/tim-cook-promised-to-put-apples-tariff-refunds-into-american-manufacturing-now-apple-is-committing-8-5-billion-to-micron-for-memory-made-in-virginia/?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (AAPL)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-17</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/insider-trading-news/zeo-energy-ceo-buys-21044-in-stock-93CH-5091484" target="_blank" rel="noopener">
+          <div class="article-title">Zeo Energy CEO buys $21,044 in stock</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-17</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/stock-market-news/santos-jv-partners-approve-14-bln-investment-in-papua-lng-project-5091474" target="_blank" rel="noopener">
+          <div class="article-title">Santos, JV partners approve ~$14 bln investment in Papua LNG project</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-17</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1sd21TUzV1R01Ka2kzSlMwdll4Z1Znc1FvX05UTzR1RXRtN3c2ZTZOTzRYZEhZX0IyTVh0RUJBSjYxOXRyVlIxNU1Na0JOZzhQZUo5Y056dlk5OGxBRW1WUjVhYmhzd3FOSkJNY19YSndQb0FQQkE?oc=5" target="_blank" rel="noopener">
+          <div class="article-title">Nikkei Stock Average Briefly Surges Over 1,100 Yen, Tracking U.S. AI Stock Rally with Semiconductor Buying - BigGo Finance</div>
+          <div class="article-meta">
+            <span>Google News (AI stocks artificial intellige)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-17</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (MSFT)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-17</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://stocktwits.com/news-articles/markets/equity/dan-niles-santa-claus-rally-micron-earnings-orcl-jabil-ai-spending-2027-outlook/cNdcGBFRacJ?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (NVDA)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-17</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/insider-trading-news/viant-technology-cfo-sells-274130-in-class-a-stock-93CH-5091471" target="_blank" rel="noopener">
+          <div class="article-title">Viant Technology CFO sells $274,130 in class A stock</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-17</span>
+            
+          </div>
+        </a>
+        
+      </div>
+
+      <!-- ── EDITOR COMMENT (조건부) ── -->
+      
+
+      <!-- ── FOOTER ── -->
+      <div class="footer">
+        <p>이 뉴스레터는 Gemini AI가 자동 생성하고 <strong style="color:#94a3b8">형</strong>이 최종 검토했습니다.</p>
+        <p class="disclaimer">
+          본 뉴스레터는 투자 권유가 아닌 정보 제공 목적으로 작성되었습니다.<br>
+          투자에 대한 최종 판단과 책임은 본인에게 있습니다.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
