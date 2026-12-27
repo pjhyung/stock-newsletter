@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026년 12월 27일 미국 주식 뉴스레터</title>
+  <style>
+    /* ── Reset & Base ── */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+      background-color: #f0f4f8;
+      color: #1a202c;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    /* ── Outer Wrapper ── */
+    .email-wrapper {
+      width: 100%;
+      padding: 24px 16px;
+      background-color: #f0f4f8;
+    }
+
+    /* ── Card Container ── */
+    .card {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    /* ── Header ── */
+    .header {
+      background: linear-gradient(135deg, #0f2044 0%, #1a56a4 60%, #2d7dd2 100%);
+      padding: 40px 48px 36px;
+      color: #ffffff;
+    }
+    .header-flag { font-size: 28px; margin-bottom: 8px; }
+    .header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.3;
+    }
+    .header-meta {
+      margin-top: 10px;
+      font-size: 13px;
+      opacity: 0.75;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 2px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── Section Common ── */
+    .section {
+      padding: 32px 48px;
+      border-bottom: 1px solid #e8ecf2;
+    }
+    .section:last-child { border-bottom: none; }
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #6b7a99;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ── Summary List ── */
+    .summary-list { list-style: none; }
+    .summary-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f4f8;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: #2d3748;
+      display: flex;
+      gap: 10px;
+    }
+    .summary-list li:last-child { border-bottom: none; }
+    .summary-dot {
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      background: #3b82f6;
+      border-radius: 50%;
+      margin-top: 8px;
+    }
+
+    /* ── Insight Box ── */
+    .insight-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #f0f9ff 100%);
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid #3b82f6;
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+    }
+    .insight-box p {
+      font-size: 15px;
+      line-height: 1.85;
+      color: #1e3a5f;
+    }
+
+    /* ── Article Cards ── */
+    .article-card {
+      display: block;
+      text-decoration: none;
+      padding: 14px 0;
+      border-bottom: 1px solid #f0f4f8;
+      transition: background 0.15s;
+    }
+    .article-card:last-child { border-bottom: none; }
+    .article-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1d4ed8;
+      line-height: 1.45;
+      margin-bottom: 5px;
+    }
+    .article-meta {
+      font-size: 12px;
+      color: #94a3b8;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .article-source-dot {
+      width: 4px; height: 4px;
+      background: #cbd5e1;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* ── Comment Box ── */
+    .comment-box {
+      background: #fafafa;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 18px 22px;
+      font-size: 14px;
+      line-height: 1.75;
+      color: #4a5568;
+    }
+    .comment-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 8px;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: #1e293b;
+      padding: 28px 48px;
+      text-align: center;
+    }
+    .footer p {
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.7;
+    }
+    .footer a { color: #94a3b8; }
+    .disclaimer {
+      margin-top: 10px;
+      font-size: 11px;
+      color: #475569;
+      padding-top: 10px;
+      border-top: 1px solid #334155;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 620px) {
+      .header { padding: 28px 24px 24px; }
+      .header h1 { font-size: 20px; }
+      .section { padding: 24px; }
+      .footer { padding: 20px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <div class="card">
+
+      <!-- ── HEADER ── -->
+      <div class="header">
+        <div class="header-flag">🇺🇸</div>
+        <h1>미국 주식 뉴스레터</h1>
+        <div class="header-meta">
+          <span>2026년 12월 27일</span>
+          <span class="badge">AI Powered</span>
+        </div>
+      </div>
+
+      <!-- ── SUMMARY ── -->
+      <div class="section">
+        <div class="section-title">📋 오늘의 주요 뉴스</div>
+        <ul class="summary-list">
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>마이크론(MU)이 기록적인 분기 매출을 달성했음에도 AI 지출에 대한 시장의 엄격한 검증과 메모리 업황 우려로 주가가 하락함 → 메모리 및 AI 인프라 관련주 전반의 변동성 확대 및 실적 기대치 눈높이 조정 불가피</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>SK하이닉스가 차세대 HBM4E 칩 양산에 돌입하며 삼성전자와의 경쟁이 격화됨과 동시에 AI 반도체 공급망 경쟁이 심화됨 → 반도체 섹터 내 기술 리더십 경쟁 가속화 및 관련 소부장 기업들의 실적 차별화 예상</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>코인베이스(COIN)가 크리스마스 당일 입금 버그를 악용한 해커들로부터 기업 자금을 탈취당했다고 발표함 → 가운테크 및 암호화폐 거래소의 보안 리스크 부각 및 사이버 보안 관련주에 대한 관심 환기</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>엔비디아(NVDA) CEO 젠슨 황이 사이버 보안 위협 대응을 위해 오픈소스 AI 모델의 광범위한 활용을 강조함 → AI 소프트웨어 및 사이버 보안 솔루션 수요 증가 가능성 시사</span>
+          </li>
+          
+        </ul>
+      </div>
+
+      <!-- ── INSIGHT ── -->
+      <div class="section">
+        <div class="section-title">💡 오늘의 투자 인사이트</div>
+        <div class="insight-box">
+          <p>오늘 시장은 마이크론의 역대급 실적 발표에도 불구하고 AI 투자 효율성에 대한 시장의 엄격한 '검증 잣대'가 작용하며 반도체 섹터의 밸류에이션 고민을 깊게 만들고 있습니다. 동시에 SK하이닉스의 HBM4E 양산 돌입과 같은 기술 경쟁은 AI 하드웨어 생태계의 성장이 둔화가닌 고도화 과정에 있음을 보여줍니다. 거시적 불확실성과 개별 기업의 보안 이슈(코인베이스 해킹 등)가 겹친 만큼, 단순한 테마성 접근보다는 실질적인 현금 창출력과 기술적 해자를 보유한 우량 기업 중심의 선별적 접근이 요구되는 시점입니다. 📌 주목 섹터: 반도체(메모리/HBM), AI 인프라, 사이버 보안 — 기술 경쟁 심화 속에서 실질적 실적 증명과 보안 수요가 부각되는 영역에 대한 선별적 접근 필요</p>
+        </div>
+      </div>
+
+      <!-- ── ARTICLES ── -->
+      <div class="section">
+        <div class="section-title">🔗 주요 기사 모음</div>
+        
+        <a class="article-card" href="https://www.fool.com/investing/2026/12/26/should-you-buy-vanguard-s-s-and-p-500-etf-now-or-wait-for-another-drop/?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (NVDA)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-27</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.tikr.com/blog/microns-great-earnings-went-unrewarded-under-ai-spending-scrutiny-oracles-24-week-says-memory-is-the-real-worry?ref=yahoofinance&tlnk=yf-261226-9fh9qr69&.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (MU)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-27</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175" target="_blank" rel="noopener">
+          <div class="article-title">China’s industrial profits rise 14.8% in January-November</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-27</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172" target="_blank" rel="noopener">
+          <div class="article-title">SK Hynix starts HBM4E chip production as Samsung rivalry intensifies</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-27</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://thehustle.videonest.co/videos/1786838/america-got-left-behind-on-ev-tech-EUo7UiIXHr?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">America Got Left Behind on EV Tech</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (TSLA)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-27</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173" target="_blank" rel="noopener">
+          <div class="article-title">SK Hynix begins mass production of next-generation HBM4E chips</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-27</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.fool.com/earnings/takeaways/2026/12/26/3-key-takeaways-investors-should-know-about-archer-aviation-stock/?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">3 Key Takeaways Investors Should Know About Archer Aviation Stock</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (BA)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-27</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.fool.com/investing/2026/12/26/prediction-nvidia-could-be-the-safest-semiconductor-investment-for-2027-despite-export-restrictions/?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (NVDA)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-27</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146" target="_blank" rel="noopener">
+          <div class="article-title">Iraq puts security forces on highest alert after militia threat</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-27</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.tikr.com/blog/the-company-is-paying-you-to-wait-microns-buyback-lets-holders-sit-through-the-cycle-debate?ref=yahoofinance&tlnk=yf-261226-mp6x6jj7&.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">“The Company Is Paying You to Wait”: Micron’s Buyback Lets Holders Sit Through the Cycle Debate</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (MU)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-26</span>
+            
+          </div>
+        </a>
+        
+      </div>
+
+      <!-- ── EDITOR COMMENT (조건부) ── -->
+      
+
+      <!-- ── FOOTER ── -->
+      <div class="footer">
+        <p>이 뉴스레터는 Gemini AI가 자동 생성하고 <strong style="color:#94a3b8">형</strong>이 최종 검토했습니다.</p>
+        <p class="disclaimer">
+          본 뉴스레터는 투자 권유가 아닌 정보 제공 목적으로 작성되었습니다.<br>
+          투자에 대한 최종 판단과 책임은 본인에게 있습니다.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
