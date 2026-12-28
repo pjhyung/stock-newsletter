@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026년 12월 28일 미국 주식 뉴스레터</title>
+  <style>
+    /* ── Reset & Base ── */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+      background-color: #f0f4f8;
+      color: #1a202c;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    /* ── Outer Wrapper ── */
+    .email-wrapper {
+      width: 100%;
+      padding: 24px 16px;
+      background-color: #f0f4f8;
+    }
+
+    /* ── Card Container ── */
+    .card {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    /* ── Header ── */
+    .header {
+      background: linear-gradient(135deg, #0f2044 0%, #1a56a4 60%, #2d7dd2 100%);
+      padding: 40px 48px 36px;
+      color: #ffffff;
+    }
+    .header-flag { font-size: 28px; margin-bottom: 8px; }
+    .header h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.3;
+    }
+    .header-meta {
+      margin-top: 10px;
+      font-size: 13px;
+      opacity: 0.75;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .badge {
+      background: rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 2px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── Section Common ── */
+    .section {
+      padding: 32px 48px;
+      border-bottom: 1px solid #e8ecf2;
+    }
+    .section:last-child { border-bottom: none; }
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #6b7a99;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ── Summary List ── */
+    .summary-list { list-style: none; }
+    .summary-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f4f8;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: #2d3748;
+      display: flex;
+      gap: 10px;
+    }
+    .summary-list li:last-child { border-bottom: none; }
+    .summary-dot {
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      background: #3b82f6;
+      border-radius: 50%;
+      margin-top: 8px;
+    }
+
+    /* ── Insight Box ── */
+    .insight-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #f0f9ff 100%);
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid #3b82f6;
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+    }
+    .insight-box p {
+      font-size: 15px;
+      line-height: 1.85;
+      color: #1e3a5f;
+    }
+
+    /* ── Article Cards ── */
+    .article-card {
+      display: block;
+      text-decoration: none;
+      padding: 14px 0;
+      border-bottom: 1px solid #f0f4f8;
+      transition: background 0.15s;
+    }
+    .article-card:last-child { border-bottom: none; }
+    .article-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #1d4ed8;
+      line-height: 1.45;
+      margin-bottom: 5px;
+    }
+    .article-meta {
+      font-size: 12px;
+      color: #94a3b8;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .article-source-dot {
+      width: 4px; height: 4px;
+      background: #cbd5e1;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* ── Comment Box ── */
+    .comment-box {
+      background: #fafafa;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 18px 22px;
+      font-size: 14px;
+      line-height: 1.75;
+      color: #4a5568;
+    }
+    .comment-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 8px;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      background: #1e293b;
+      padding: 28px 48px;
+      text-align: center;
+    }
+    .footer p {
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.7;
+    }
+    .footer a { color: #94a3b8; }
+    .disclaimer {
+      margin-top: 10px;
+      font-size: 11px;
+      color: #475569;
+      padding-top: 10px;
+      border-top: 1px solid #334155;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 620px) {
+      .header { padding: 28px 24px 24px; }
+      .header h1 { font-size: 20px; }
+      .section { padding: 24px; }
+      .footer { padding: 20px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <div class="card">
+
+      <!-- ── HEADER ── -->
+      <div class="header">
+        <div class="header-flag">🇺🇸</div>
+        <h1>미국 주식 뉴스레터</h1>
+        <div class="header-meta">
+          <span>2026년 12월 28일</span>
+          <span class="badge">AI Powered</span>
+        </div>
+      </div>
+
+      <!-- ── SUMMARY ── -->
+      <div class="section">
+        <div class="section-title">📋 오늘의 주요 뉴스</div>
+        <ul class="summary-list">
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>트럼프 대통령이 연준을 미국의 '가장 위험한 적'으로 지칭하며 금리 인하를 강하게 압박함 → 통화 정책 불확실성 확대 및 국채 시장 변동성 증가 예상</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>트럼프가 대중국 반도체 수출 통제 법안(Export Controls Modernization Act)을 '나쁘고 위험하다'며 거부 의사를 밝힘 → NVDA, AMD, INTC 등 빅테크 및 반도체 주가 하락 압력</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>SK하이닉스가 차세대 고성능 메모리 HBM4E 양산을 조기 시작함 → 글로벌 메모리 반도체 및 AI 인프라 투자 심리에 긍정적 영향</span>
+          </li>
+          
+          <li>
+            <span class="summary-dot"></span>
+            <span>일본은행(BOJ)의 정책 시그널과 약세 엔화 여파로 엔화가 5개월 만에 최저치를 기록함 → 환율 변동성 확대 및 일본 수출 관련 자산 영향 주목</span>
+          </li>
+          
+        </ul>
+      </div>
+
+      <!-- ── INSIGHT ── -->
+      <div class="section">
+        <div class="section-title">💡 오늘의 투자 인사이트</div>
+        <div class="insight-box">
+          <p>연말 거래일을 앞둔 미국 증시는 연준의 독립성을 흔드는 정치적 압박과 미·중 무역 갈등 재부각이라는 거시적 역풍을 마주하고 있습니다. 트럼프 대통령의 연준 비판과 대중국 반도체 법안 관련 발언은 NVDA, INTC 등 주요 반도체 및 기술주들의 단기 변동성을 키우는 요인으로 작용하고 있으며, 인플레이션 우려와 맞물려 시장의 경계감을 높이고 있습니다. 반면, SK하이닉스의 HBM4E 조기 양산 소식은 AI 인프라 수요가 여전히 견조함을 증명하며 관련 하드웨어 섹터의 펀더멘털을 지지하고 있습니다. 따라서 투자자들은 거시경제의 정책적 노이즈 속에서 실적 가시성이 높은 차세대 기술 섹터와 방어적 포트폴리오의 균형을 십분 고려할 필요가 있습니다. 📌 주목 섹터: 반도체(Semiconductors), 인공지능(AI), 귀금속(Precious Metals) — 지정학적 리스크와 통화정책 불확실성 속에서 차세대 제품 양산 모멘텀과 헤지 수단으로서의 가치 주목</p>
+        </div>
+      </div>
+
+      <!-- ── ARTICLES ── -->
+      <div class="section">
+        <div class="section-title">🔗 주요 기사 모음</div>
+        
+        <a class="article-card" href="https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html" target="_blank" rel="noopener">
+          <div class="article-title">The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates</div>
+          <div class="article-meta">
+            <span>CNBC Top News</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-28</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5" target="_blank" rel="noopener">
+          <div class="article-title">The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC</div>
+          <div class="article-meta">
+            <span>Google News (Federal Reserve interest rates)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-28</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233" target="_blank" rel="noopener">
+          <div class="article-title">Yen briefly hits 5-month low after BOJ policy signals</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-28</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.fool.com/investing/2026/12/27/not-ionq-not-rigetti-this-is-the-quantum-stock-i-d-buy-for-2027-and-beyond/?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (NVDA)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-28</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222" target="_blank" rel="noopener">
+          <div class="article-title">Bank of Japan debated inflationary impact of weak yen, December summary shows</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-28</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://unchainedcrypto.com/is-the-ai-race-getting-more-dangerous-why-googles-good-models-make-it-worse/?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">Is the AI Race Getting More Dangerous? Why Google’s Good Models Make It ‘Worse’</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (GOOGL)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-28</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://stocktwits.com/news-articles/markets/equity/spcx-googl-amzn-meta-intc-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdM3F6RaBH?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (GOOGL)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-28</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197" target="_blank" rel="noopener">
+          <div class="article-title">Electrolux says cyberattack on Australian online stores may impact 18,000 customers</div>
+          <div class="article-meta">
+            <span>Investing.com</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-28</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu?.tsrc=rss" target="_blank" rel="noopener">
+          <div class="article-title">SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule</div>
+          <div class="article-meta">
+            <span>Yahoo Finance (MU)</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-28</span>
+            
+          </div>
+        </a>
+        
+        <a class="article-card" href="https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html" target="_blank" rel="noopener">
+          <div class="article-title">Japan’s megabanks are betting billions on India’s credit boom</div>
+          <div class="article-meta">
+            <span>CNBC Top News</span>
+            
+            <span class="article-source-dot"></span>
+            <span>2026-12-28</span>
+            
+          </div>
+        </a>
+        
+      </div>
+
+      <!-- ── EDITOR COMMENT (조건부) ── -->
+      
+
+      <!-- ── FOOTER ── -->
+      <div class="footer">
+        <p>이 뉴스레터는 Gemini AI가 자동 생성하고 <strong style="color:#94a3b8">형</strong>이 최종 검토했습니다.</p>
+        <p class="disclaimer">
+          본 뉴스레터는 투자 권유가 아닌 정보 제공 목적으로 작성되었습니다.<br>
+          투자에 대한 최종 판단과 책임은 본인에게 있습니다.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
